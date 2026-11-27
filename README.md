@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Jose Huerta 👋
 
-<!--
-**JoseHuerta23/JoseHuerta23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer from Mexico building custom web systems with **Python and Django** for government institutions (INM, Electoral Tribunal of Tlaxcala, municipal governments).
 
-Here are some ideas to get you started:
+- 🛠️ Django · Django REST Framework · PostgreSQL · React · React Native · Docker · AWS
+- 🏛️ Institutional systems, document management, access control and SaaS products
+- 🎓 M.S. in Computer Systems (in progress) · Lecturer at UPTrep
+- 🌎 Open to remote backend / full-stack roles (CST, UTC-6)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 [LinkedIn](https://www.linkedin.com/in/jose-huerta-dev/) · garciapepe148@gmail.com
+
+## Featured projects
+
+- **Online Exam Platform**: Django + PostgreSQL. File-based question import, auto-grading, live monitoring, tab-switch detection.
+- **Guberna**: municipal revenue platform. Django, CFDI invoicing, Celery + Redis.
+- **ACSYS**: institutional access-control system.
